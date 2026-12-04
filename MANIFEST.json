@@ -1,8 +1,12 @@
 {
   "version": "1.0.0",
-  "count": 46,
+  "count": 47,
   "hash": "sha256[:16]",
   "files": {
+    ".gitattributes": {
+      "sha256_16": "45441d44a290253a",
+      "size": 71
+    },
     ".gitignore": {
       "sha256_16": "f34fbbc8d5630654",
       "size": 67
