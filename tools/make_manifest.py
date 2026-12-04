@@ -17,11 +17,11 @@ from_git = "--from-git" in sys.argv
 
 files = {}
 if from_git:
-    out = subprocess.check_output(["git", "-C", root, "ls-tree", "-r", "--name-only", "HEAD"])
+    out = subprocess.check_output(["git", "-c", "core.quotepath=false", "-C", root, "ls-tree", "-r", "--name-only", "HEAD"])
     for rel in out.decode("utf-8").splitlines():
         if rel == "MANIFEST.json":
             continue
-        b = subprocess.check_output(["git", "-C", root, "cat-file", "blob", "HEAD:" + rel])
+        b = subprocess.check_output(["git", "-c", "core.quotepath=false", "-C", root, "cat-file", "blob", "HEAD:" + rel])
         files[rel] = {"sha256_16": hashlib.sha256(b).hexdigest()[:16], "size": len(b)}
 else:
     skip_dirs = {".git", "__pycache__", ".idea", ".vscode"}
