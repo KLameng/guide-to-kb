@@ -161,8 +161,8 @@
       "size": 5016
     },
     "tools/make_manifest.py": {
-      "sha256_16": "ca7d6b42e48dffe5",
-      "size": 2078
+      "sha256_16": "db1735cc0e050cf2",
+      "size": 2138
     },
     "tools/mutation_check.py": {
       "sha256_16": "93b7bf8f565fb36f",
