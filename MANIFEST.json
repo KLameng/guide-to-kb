@@ -1,0 +1,191 @@
+{
+  "version": "1.0.0",
+  "count": 46,
+  "hash": "sha256[:16]",
+  "files": {
+    ".gitignore": {
+      "sha256_16": "f34fbbc8d5630654",
+      "size": 67
+    },
+    "LICENSE": {
+      "sha256_16": "b65a61b9673e8d8d",
+      "size": 1064
+    },
+    "README.md": {
+      "sha256_16": "273cb4d040c37dcb",
+      "size": 4695
+    },
+    "安装.md": {
+      "sha256_16": "e0b149449dfda3f8",
+      "size": 2104
+    },
+    "docs/契约.md": {
+      "sha256_16": "ab1b040edfe259e8",
+      "size": 2893
+    },
+    "library/index_total.json": {
+      "sha256_16": "a1e77cbfe33ede94",
+      "size": 371
+    },
+    "library/G00/index_G00.json": {
+      "sha256_16": "540d9b68eec8e7f3",
+      "size": 2078
+    },
+    "library/G00/recall_probes.json": {
+      "sha256_16": "87ce1e8fb3776c2c",
+      "size": 1860
+    },
+    "library/G00/slices/001_适用范围.md": {
+      "sha256_16": "fab03ef9211a308c",
+      "size": 615
+    },
+    "library/G00/slices/002_三条底线.md": {
+      "sha256_16": "48ce36bf4643bfe3",
+      "size": 582
+    },
+    "library/G00/slices/003_术语约定.md": {
+      "sha256_16": "a911d9a7350e77b3",
+      "size": 687
+    },
+    "library/G00/slices/004_四步流程.md": {
+      "sha256_16": "3243025f1be86abc",
+      "size": 627
+    },
+    "library/G00/slices/005_复评节奏.md": {
+      "sha256_16": "ed43a102f6517efb",
+      "size": 547
+    },
+    "library/G00/slices/006_三类误用.md": {
+      "sha256_16": "ba20ce01fe74c1f8",
+      "size": 556
+    },
+    "skills/fidelity-check/SKILL.md": {
+      "sha256_16": "385e0d679360a0dd",
+      "size": 3829
+    },
+    "skills/guide-to-kb/SKILL.md": {
+      "sha256_16": "b5726a29adeb9843",
+      "size": 16491
+    },
+    "skills/guide-to-kb/scripts/templates/G01/_build_final.py": {
+      "sha256_16": "9d26bdc35567c020",
+      "size": 3928
+    },
+    "skills/guide-to-kb/scripts/templates/G01/_build_index.py": {
+      "sha256_16": "ca6b1de6376bdc12",
+      "size": 12704
+    },
+    "skills/guide-to-kb/scripts/templates/G01/_build_slices.py": {
+      "sha256_16": "a284547bab577384",
+      "size": 8635
+    },
+    "skills/guide-to-kb/scripts/templates/G01/_gen_overview.py": {
+      "sha256_16": "b24e4e60aa5f69ca",
+      "size": 1033
+    },
+    "skills/guide-to-kb/scripts/templates/G01/_gen_probes.py": {
+      "sha256_16": "f1a92741eb55d432",
+      "size": 5077
+    },
+    "skills/guide-to-kb/scripts/templates/G02/_build_final.py": {
+      "sha256_16": "1e2e69e9e04c3a00",
+      "size": 2834
+    },
+    "skills/guide-to-kb/scripts/templates/G02/_build_index.py": {
+      "sha256_16": "08cabfa290791713",
+      "size": 12759
+    },
+    "skills/guide-to-kb/scripts/templates/G02/_build_slices.py": {
+      "sha256_16": "d1c22431b6d1c337",
+      "size": 5397
+    },
+    "skills/guide-to-kb/scripts/templates/G02/_gen_conv_checklist.py": {
+      "sha256_16": "8654f5ed3cefb04a",
+      "size": 12509
+    },
+    "skills/guide-to-kb/scripts/templates/G02/_gen_overview.py": {
+      "sha256_16": "ae8c82e478482ba8",
+      "size": 1565
+    },
+    "skills/guide-to-kb/scripts/templates/G02/_gen_probes.py": {
+      "sha256_16": "22639ace426252f1",
+      "size": 5043
+    },
+    "skills/guide-to-kb/scripts/templates/G02/_stamp_slices.py": {
+      "sha256_16": "c69e08e556336bbb",
+      "size": 2749
+    },
+    "skills/guide-to-kb-en/SKILL.md": {
+      "sha256_16": "147d7ae97de1641e",
+      "size": 40569
+    },
+    "skills/kb-reader/SKILL.md": {
+      "sha256_16": "8bb2ed64299acf80",
+      "size": 7889
+    },
+    "skills/kb-recall-tester/SKILL.md": {
+      "sha256_16": "371516dbeee9a745",
+      "size": 5784
+    },
+    "skills/kb-recall-tester/scripts/recall_test.py": {
+      "sha256_16": "0b32f4a7d05bad2f",
+      "size": 5955
+    },
+    "tools/contract_check.py": {
+      "sha256_16": "aa1f1e15725b41a6",
+      "size": 7008
+    },
+    "tools/element_dict.json": {
+      "sha256_16": "04e2387ee33177ff",
+      "size": 975
+    },
+    "tools/element_dict_check.py": {
+      "sha256_16": "05db818538be3695",
+      "size": 2075
+    },
+    "tools/granularity_check.py": {
+      "sha256_16": "b6793b06ad93f846",
+      "size": 2080
+    },
+    "tools/index_coverage_check.py": {
+      "sha256_16": "a395a29005c665f1",
+      "size": 2684
+    },
+    "tools/index_stamp_slice_check.py": {
+      "sha256_16": "a349f50c588dc514",
+      "size": 8837
+    },
+    "tools/kb_contract.schema.json": {
+      "sha256_16": "6f0a33e62217fb3a",
+      "size": 5016
+    },
+    "tools/make_manifest.py": {
+      "sha256_16": "71da9a5c2f0d5724",
+      "size": 1231
+    },
+    "tools/mutation_check.py": {
+      "sha256_16": "7bceeda831ebd4ef",
+      "size": 6028
+    },
+    "tools/parity_check.py": {
+      "sha256_16": "dec515dea20c377c",
+      "size": 2278
+    },
+    "tools/recall_test.py": {
+      "sha256_16": "74071ce3d195fe42",
+      "size": 9645
+    },
+    "tools/reconstruct_check.py": {
+      "sha256_16": "6995f8e398e62c56",
+      "size": 2680
+    },
+    "tools/slice_stats.py": {
+      "sha256_16": "56b91831ba47567a",
+      "size": 4252
+    },
+    "tools/verify_lib.py": {
+      "sha256_16": "64a7ea1e2cc21cb7",
+      "size": 5962
+    }
+  }
+}

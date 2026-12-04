@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kb_contract.schema.json",
+  "title": "KB Contract — 三技能共享数据契约",
+  "description": "guide-to-kb(造库) / kb-reader(用库) / kb-recall-tester(质检) 共引的机器可校验契约。定义两级索引、src_stamp、来源戳、切片命名、探针、咨询要素字典。字段漂移 → contract_check.py 运行时报警。",
+  "version": "1.0.0",
+
+  "$defs": {
+    "room_ref": {
+      "type": "object",
+      "properties": {
+        "room_id": { "type": "string", "pattern": "^G\\d{2,}$" },
+        "guide": { "type": "string" },
+        "year": { "type": "integer" },
+        "topic": { "type": "string" },
+        "element_count": { "type": "integer", "minimum": 0 },
+        "status": { "enum": ["current", "historical"] },
+        "version": { "type": "string" }
+      },
+      "required": ["room_id", "guide", "year", "topic", "element_count", "status"],
+      "additionalProperties": true
+    },
+
+    "index_total": {
+      "type": "object",
+      "properties": {
+        "library_id": { "type": "string" },
+        "version": { "type": "string" },
+        "generated_at": { "type": "string", "format": "date-time" },
+        "rooms": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/room_ref" }
+        }
+      },
+      "required": ["library_id", "version", "generated_at", "rooms"]
+    },
+
+    "semantic_element": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "pattern": "^SE-\\d{3,}$" },
+        "element": { "type": "string" },
+        "type": { "type": "string" },
+        "slice_ids": { "type": "array", "items": { "type": "string" } },
+        "anchor": { "type": "string" },
+        "src_stamp": { "type": "string", "pattern": "^G\\d{2,}:S\\d{3,}:SE-\\d{3,}$" }
+      },
+      "required": ["id", "element", "type", "slice_ids", "anchor", "src_stamp"],
+      "additionalProperties": true
+    },
+
+    "figure_asset": {
+      "type": "object",
+      "properties": {
+        "figure_id": { "type": "string", "pattern": "^F\\d{2,}$" },
+        "caption": { "type": "string" },
+        "asset": { "type": "string" },
+        "slice": { "type": "string" }
+      },
+      "required": ["figure_id", "caption", "asset", "slice"],
+      "additionalProperties": true
+    },
+
+    "index_room": {
+      "type": "object",
+      "properties": {
+        "room_id": { "type": "string", "pattern": "^G\\d{2,}$" },
+        "guide": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "org": { "type": "string" },
+            "year": { "type": "integer" },
+            "version": { "type": "string" },
+            "language": { "enum": ["zh", "en"] }
+          },
+          "required": ["name", "year", "language"]
+        },
+        "semantic_elements": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/semantic_element" }
+        },
+        "source_base": { "type": "string", "pattern": "^\\[来源\\]G\\d{2,}$" },
+        "content_hash": { "type": "string" },
+        "figures": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/figure_asset" }
+        }
+      },
+      "required": ["room_id", "guide", "semantic_elements", "source_base", "content_hash"]
+    },
+
+    "src_stamp": {
+      "type": "string",
+      "description": "房间:切片:元素，三段正则",
+      "pattern": "^G\\d{2,}:S\\d{3,}:SE-\\d{3,}$"
+    },
+
+    "slice_name": {
+      "type": "string",
+      "description": "{三位序号}_{简述}.md（连续、零填充）",
+      "pattern": "^\\d{3}[a-z]?_\\S+\\.md$"
+    },
+
+    "recall_probe": {
+      "type": "object",
+      "properties": {
+        "probe_id": { "type": "string", "pattern": "^P-\\d{3,}$" },
+        "guide": { "type": "string" },
+        "slice_ids": { "type": "array", "items": { "type": "string" } },
+        "anchor": { "type": "string" },
+        "q_type": { "enum": ["aligned", "cold", "multi_slice", "distractor"] },
+        "recall_q": { "type": "string" },
+        "cold_q": { "type": "string" },
+        "required_elements": { "type": "array", "items": { "type": "string" } },
+        "content_hash": { "type": "string" },
+        "review": { "type": "string" }
+      },
+      "required": ["probe_id", "guide", "slice_ids", "anchor", "q_type", "recall_q", "content_hash", "review"]
+    },
+
+    "element_dict": {
+      "type": "object",
+      "properties": {
+        "version": { "type": "string" },
+        "categories": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["version", "categories"]
+    }
+  },
+
+  "type": "object",
+  "properties": {
+    "index_total": { "$ref": "#/$defs/index_total" },
+    "index_room": { "$ref": "#/$defs/index_room" },
+    "src_stamp": { "$ref": "#/$defs/src_stamp" },
+    "slice_name": { "$ref": "#/$defs/slice_name" },
+    "recall_probe": { "$ref": "#/$defs/recall_probe" },
+    "element_dict": { "$ref": "#/$defs/element_dict" }
+  }
+}

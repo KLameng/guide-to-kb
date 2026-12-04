@@ -1,0 +1,16 @@
+{
+  "library_id": "demo-kb",
+  "version": "1.0.0",
+  "generated_at": "2026-12-04T00:00:00+08:00",
+  "rooms": [
+    {
+      "room_id": "G00",
+      "guide": "示例共识：遗传咨询记录的写法（虚构样例）",
+      "year": 2026,
+      "topic": "知识库结构演示",
+      "element_count": 6,
+      "status": "current",
+      "version": "demo-1"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+*_recall_report.json
+.DS_Store
+Thumbs.db

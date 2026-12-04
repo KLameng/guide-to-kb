@@ -1,0 +1,75 @@
+{
+  "room_id": "G00",
+  "guide": {
+    "name": "示例共识：遗传咨询记录的写法（虚构样例）",
+    "org": "示例（虚构，非真实机构）",
+    "year": 2026,
+    "version": "demo-1",
+    "language": "zh"
+  },
+  "source_base": "[来源]G00",
+  "content_hash": "9121e7de83e3c1314ff6103f18945e86c7bffb991a94e427ef309d5fcb7d31eb",
+  "notes": "本房为演示用虚构文本，不对应任何真实指南，不得作为医学依据引用。",
+  "semantic_elements": [
+    {
+      "id": "SE-001",
+      "element": "适用范围与读者",
+      "type": "适用人群",
+      "slice_ids": [
+        "001_适用范围.md"
+      ],
+      "anchor": "一、适用范围",
+      "src_stamp": "G00:S001:SE-001"
+    },
+    {
+      "id": "SE-002",
+      "element": "三条底线：可追溯/证据与结论分开/不确定写不确定",
+      "type": "报告规范",
+      "slice_ids": [
+        "002_三条底线.md"
+      ],
+      "anchor": "二、三条底线",
+      "src_stamp": "G00:S002:SE-002"
+    },
+    {
+      "id": "SE-003",
+      "element": "术语约定：房间/切片/语义元素/来源戳",
+      "type": "定义术语",
+      "slice_ids": [
+        "003_术语约定.md"
+      ],
+      "anchor": "三、术语约定",
+      "src_stamp": "G00:S003:SE-003"
+    },
+    {
+      "id": "SE-004",
+      "element": "建库/读库/质检/归档四步流程",
+      "type": "遗传咨询流程",
+      "slice_ids": [
+        "004_四步流程.md"
+      ],
+      "anchor": "四、四步流程",
+      "src_stamp": "G00:S004:SE-004"
+    },
+    {
+      "id": "SE-005",
+      "element": "复评节奏与换版处理",
+      "type": "随访",
+      "slice_ids": [
+        "005_复评节奏.md"
+      ],
+      "anchor": "五、复评节奏",
+      "src_stamp": "G00:S005:SE-005"
+    },
+    {
+      "id": "SE-006",
+      "element": "三类误用：整篇一片/改写原文/索引与切片两套",
+      "type": "其他",
+      "slice_ids": [
+        "006_三类误用.md"
+      ],
+      "anchor": "六、三类误用",
+      "src_stamp": "G00:S006:SE-006"
+    }
+  ]
+}

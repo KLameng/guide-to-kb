@@ -1,0 +1,56 @@
+{
+  "guide": "示例共识：遗传咨询记录的写法（虚构样例）",
+  "room_id": "G00",
+  "probes": [
+    {
+      "probe_id": "P001",
+      "guide": "示例共识：遗传咨询记录的写法（虚构样例）",
+      "q_type": "alignment",
+      "recall_q": "这份示例共识适用于谁？",
+      "required_elements": ["SE-001"],
+      "slice_ids": ["001_适用范围.md"],
+      "anchor": "一、适用范围",
+      "review": ""
+    },
+    {
+      "probe_id": "P002",
+      "guide": "示例共识：遗传咨询记录的写法（虚构样例）",
+      "q_type": "alignment",
+      "recall_q": "记录的三条底线分别是什么？",
+      "required_elements": ["SE-002"],
+      "slice_ids": ["002_三条底线.md"],
+      "anchor": "二、三条底线",
+      "review": ""
+    },
+    {
+      "probe_id": "P003",
+      "guide": "示例共识：遗传咨询记录的写法（虚构样例）",
+      "q_type": "definition",
+      "recall_q": "来源戳 GXX:SXXX:SE-XXX 的三段各指什么？",
+      "required_elements": ["SE-003"],
+      "slice_ids": ["003_术语约定.md"],
+      "anchor": "三、术语约定",
+      "review": ""
+    },
+    {
+      "probe_id": "P004",
+      "guide": "示例共识：遗传咨询记录的写法（虚构样例）",
+      "q_type": "process",
+      "recall_q": "从 PDF 到可读的库要走哪四步？",
+      "required_elements": ["SE-004"],
+      "slice_ids": ["004_四步流程.md"],
+      "anchor": "四、四步流程",
+      "review": ""
+    },
+    {
+      "probe_id": "P005",
+      "guide": "示例共识：遗传咨询记录的写法（虚构样例）",
+      "q_type": "process",
+      "recall_q": "指南换版时旧房间怎么处理？",
+      "required_elements": ["SE-005"],
+      "slice_ids": ["005_复评节奏.md"],
+      "anchor": "五、复评节奏",
+      "review": ""
+    }
+  ]
+}
